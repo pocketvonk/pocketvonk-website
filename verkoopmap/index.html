@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PocketVonk Verkoopmap</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0a0d0b;color:#f3f6f1;font:17px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif;padding:24px}
+main{width:100%;max-width:420px;display:grid;gap:16px}
+.logo{display:flex;align-items:center;gap:8px;font:700 24px "Space Grotesk",system-ui,sans-serif}
+.logo b{color:#8dff1c}
+h1{font:700 30px/1.1 "Space Grotesk",system-ui,sans-serif;margin:8px 0 0}
+p{margin:0;color:#a9b5aa}
+label{display:grid;gap:8px;font-size:15px;color:#a9b5aa}
+input[type=text]{font:18px ui-monospace,Menlo,Consolas,monospace;background:#151a16;color:#f3f6f1;border:1px solid #252e26;border-radius:14px;padding:15px;width:100%}
+input[type=text]:focus{outline:2px solid #8dff1c;outline-offset:2px}
+.ck{display:flex;gap:10px;align-items:center;font-size:15px;color:#f3f6f1}
+.ck input{width:22px;height:22px;accent-color:#8dff1c;margin:0}
+button{min-height:54px;border:0;border-radius:999px;background:#8dff1c;color:#0a0d0b;font:600 18px Inter,system-ui,sans-serif;cursor:pointer}
+button[disabled]{opacity:.6}
+#msg{color:#ff6b79;font-weight:600;min-height:24px}
+.sm{font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<div class="logo"><svg viewBox="0 0 24 30" width="24" height="30" aria-hidden="true"><rect x="8" y="1" width="8" height="4" rx="1.5" fill="#f3f6f1"/><rect x="2.5" y="4.5" width="19" height="24" rx="5" fill="none" stroke="#f3f6f1" stroke-width="2.4"/><path d="M13.5 9 8 17.5h4L10.5 24 16 15h-4z" fill="#8dff1c"/></svg><span><b>P</b>ocket<b>V</b>onk</span></div>
+<h1>Verkoopmap</h1>
+<p>Alleen voor partners van PocketVonk. Vul de code in die je van Joop hebt gekregen.</p>
+<form id="f" autocomplete="off">
+<div style="display:grid;gap:14px">
+<label for="code">Jouw code<input type="text" id="code" name="pv-toegang" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="A1-woord-woord-woord-woord-0000"></label>
+<label class="ck"><input type="checkbox" id="keep" checked> Onthoud de code op dit toestel</label>
+<button type="submit" id="go">Open de verkoopmap</button>
+<p id="msg" role="alert"></p>
+</div>
+</form>
+<p class="sm">Geen code, of werkt hij niet meer? App Joop: 06 25 26 92 22.</p>
+</main>
+<script>
+(function(){
+const $=i=>document.getElementById(i),LS='pv-map-code';
+const ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const norm=s=>s.trim().replace(/\s+/g,'-').replace(/[\u2010-\u2015]/g,'-').replace(/-+/g,'-').toLowerCase().replace(/^([a-z])/,m=>m.toUpperCase());
+async function open(code,quiet){
+ const msg=$('msg'),go=$('go');code=norm(code);const slot=code.split('-')[0].toUpperCase();code=slot+code.slice(slot.length);
+ if(!window.crypto||!crypto.subtle){msg.textContent='Deze browser kan de map niet openen. Probeer Safari of Chrome.';return false}
+ go.disabled=true;go.textContent='Bezig met openen...';msg.textContent='';
+ try{
+  const keys=await fetch('keys.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('net');return r.json()});
+  const k=keys.k[slot];if(!k)throw new Error('code');
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);
+  const kek=await crypto.subtle.deriveKey({name:'PBKDF2',salt:ub(k.s),iterations:keys.n,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  let raw;try{raw=await crypto.subtle.decrypt({name:'AES-GCM',iv:ub(k.i),additionalData:new TextEncoder().encode('pv-key-v1')},kek,ub(k.w))}catch(e){throw new Error('code')}
+  const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  go.textContent='Map laden...';
+  const bin=new Uint8Array(await fetch('map.bin?v='+keys.v).then(r=>{if(!r.ok)throw new Error('net');return r.arrayBuffer()}));
+  const plain=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:bin.slice(0,12),additionalData:new TextEncoder().encode('pv-map-v1')},key,bin.slice(12)));
+  const hl=new DataView(plain.buffer).getUint32(0),head=JSON.parse(new TextDecoder().decode(plain.slice(4,4+hl)));
+  let o=4+hl;const html=new TextDecoder().decode(plain.slice(o,o+head.html));o+=head.html;
+  const im={};for(const[n,l]of head.img){im[n]=URL.createObjectURL(new Blob([plain.slice(o,o+l)],{type:'image/jpeg'}));o+=l}
+  try{if($('keep').checked)localStorage.setItem(LS,code);else localStorage.removeItem(LS)}catch(e){}
+  const doc=html.replace('<body>','<body><script>window.PVIMG='+JSON.stringify(im)+';window.pvUit=function(){try{localStorage.removeItem("'+LS+'")}catch(e){}location.reload()}<\/script>');
+  document.open();document.write(doc);document.close();return true;
+ }catch(e){
+  if(e.message==='code'){try{localStorage.removeItem(LS)}catch(x){}msg.textContent=quiet?'Je code werkt niet meer. Vraag Joop om een nieuwe.':'Deze code klopt niet. Let op de streepjes en de cijfers aan het eind.'}
+  else msg.textContent='Laden lukt niet. Controleer je internet en probeer opnieuw.';
+  go.disabled=false;go.textContent='Open de verkoopmap';return false}
+}
+$('f').addEventListener('submit',e=>{e.preventDefault();const c=$('code').value;if(!c.trim()){$('msg').textContent='Vul eerst je code in.';return}open(c,false)});
+let saved=null;try{saved=localStorage.getItem(LS)}catch(e){}
+if(saved){$('code').value=saved;open(saved,true)}
+})();
+</script>
+</body>
+</html>

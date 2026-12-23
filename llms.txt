@@ -1,0 +1,66 @@
+# PocketVonk
+
+> PocketVonk levert powerbankstations aan horeca, hotels, zalen, vergaderlocaties, evenementen, feesten, sportclubs, winkels en wachtruimtes. Gasten huren met hun pas of telefoon een volle powerbank, laden op waar ze zitten en leveren hem in bij elk PocketVonk-station. PocketVonk is een merk van Bakker on Tour uit Bergen op Zoom (KvK 62848887).
+
+## Aanbod (zakelijke prijzen, exclusief btw)
+
+- Kopen: 949 euro eenmalig, complete set met 8 powerbanks, 2 reservepowerbanks en kaartlezer.
+- Kopen met installatie: 1.399 euro eenmalig, inclusief plaatsen, aansluiten, proefverhuur en uitleg aan personeel.
+- Gratis plaatsen: 0 euro. PocketVonk plaatst en onderhoudt het station (eigendom PocketVonk) en betaalt de zaak elke maand 25% van de huuropbrengst exclusief btw, en 40% over alles boven 60 verhuringen per maand. Minimaal 12 maanden, op geschikte locaties.
+- Dagverhuur, gasten betalen zelf: 149 euro de eerste dag, 75 euro per extra dag.
+- Dagverhuur, gratis voor gasten: 249 euro de eerste dag, 125 euro per extra dag; 35 euro per powerbank die niet terugkomt.
+- Bezorgen en ophalen bij dagverhuur: gratis binnen 50 km van Bergen op Zoom, daarbuiten 0,50 euro per km.
+
+## Bestellen
+
+- Levertijd van een nieuw station: circa 5 tot 7 weken.
+- Kopen: 30% aanbetaling bij de PocketVonk 8 en 12, 50% bij stations met 24 vakken of meer; de rest bij levering. Niet geleverd binnen 9 weken na de aanbetaling: kosteloos annuleren en geld terug.
+- Geen maandkosten bij een gekocht station: simkaart en software betaalt PocketVonk.
+- Dagverhuur: 50% aanbetaling. Gratis plaatsen: geen aanbetaling.
+
+## Voor gasten
+
+- Huur: 3 euro per begonnen half uur, maximaal 20 euro per 24 uur, inclusief btw.
+- Bij de start wordt 50 euro gereserveerd op de pas; de gast betaalt alleen de huur.
+- Niet terug binnen 24 uur: 50 euro in totaal en de powerbank is van de gast.
+
+## Pagina's
+
+- [Home](https://pocketvonk.nl/): hoe het werkt, het station, prijzen, veelgestelde vragen en offerte aanvragen.
+- [Voor wie](https://pocketvonk.nl/voor-wie): alle markten op een rij.
+- [Horeca](https://pocketvonk.nl/horeca): Cafés, restaurants, bars, nachtclubs en strandpaviljoens.
+- [Hotels en verblijf](https://pocketvonk.nl/hotels): Hotels, B&B's, hostels, vakantieparken en campings.
+- [Zalen en feestlocaties](https://pocketvonk.nl/zalen): Partycentra, trouwlocaties, buurthuizen, theaters en poppodia.
+- [Vergaderen en congressen](https://pocketvonk.nl/vergaderlocaties): Vergaderlocaties, congrescentra, beurshallen en coworkingplekken.
+- [Evenementen en festivals](https://pocketvonk.nl/evenementen): Festivals, bedrijfsevenementen, sportevenementen, markten en braderieën.
+- [Feesten en partijen](https://pocketvonk.nl/feesten): Bruiloften, jubilea, verjaardagen en bedrijfsfeesten.
+- [Sport en vrije tijd](https://pocketvonk.nl/sport-en-recreatie): Sportclubs en kantines, sportscholen, zwembaden, pretparken, dierentuinen en musea.
+- [Wachten en winkelen](https://pocketvonk.nl/wachtruimtes-en-winkels): Winkelcentra, kappers, garages, wachtruimtes, bibliotheken en scholen.
+- [Dagverhuur](https://pocketvonk.nl/dagverhuur): een station huren voor een evenement, bruiloft of feest.
+- [Alle stations](https://pocketvonk.nl/assortiment): stations van 8 tot 96 powerbanks, op de toonbank, staand binnen en spatwaterdicht buiten, met levertijden.
+- [Gratis of eigen station](https://pocketvonk.nl/gratis-of-eigen-station): gratis station met 25% van de opbrengst voor de zaak (40% boven 60 verhuringen per maand), of zelf kopen; vergelijking met rekenvoorbeeld.
+- [Verdien mee](https://pocketvonk.nl/verdien-mee): meeverdienen op twee manieren: als tipgever (een zaak tippen nadat je zelf met de eigenaar hebt gesproken, €25 tot €50 per station) of als partner (zelf verkopen, €150 tot €250 per verkocht station).
+- [Tipgever](https://pocketvonk.nl/tipgever): zo tip je een zaak, met bedragen en rekenhulp
+- [Partner](https://pocketvonk.nl/partner): zelf verkopen en plaatsen, met provisie, bonussen en rekenhulp
+- [Werkgebied](https://pocketvonk.nl/werkgebied): heel Nederland; in de eigen regio West-Brabant en Zeeland pagina's voor [Bergen op Zoom](https://pocketvonk.nl/powerbankstation-bergen-op-zoom), [Roosendaal](https://pocketvonk.nl/powerbankstation-roosendaal), [Breda](https://pocketvonk.nl/powerbankstation-breda), [Etten-Leur](https://pocketvonk.nl/powerbankstation-etten-leur), [Goes](https://pocketvonk.nl/powerbankstation-goes) en [Tholen](https://pocketvonk.nl/powerbankstation-tholen). Kopen en gratis plaatsen kan in heel Nederland, met pagina's per provincie: [Noord-Brabant](https://pocketvonk.nl/powerbankstation-noord-brabant), [Zeeland](https://pocketvonk.nl/powerbankstation-zeeland), [Zuid-Holland](https://pocketvonk.nl/powerbankstation-zuid-holland), [Noord-Holland](https://pocketvonk.nl/powerbankstation-noord-holland), [Utrecht](https://pocketvonk.nl/powerbankstation-utrecht), [Gelderland](https://pocketvonk.nl/powerbankstation-gelderland), [Overijssel](https://pocketvonk.nl/powerbankstation-overijssel), [Flevoland](https://pocketvonk.nl/powerbankstation-flevoland), [Friesland](https://pocketvonk.nl/powerbankstation-friesland), [Groningen](https://pocketvonk.nl/powerbankstation-groningen), [Drenthe](https://pocketvonk.nl/powerbankstation-drenthe), [Limburg](https://pocketvonk.nl/powerbankstation-limburg). Storingen: direct hulp op afstand, streven naar oplossing binnen 7 dagen.
+- [Checklist feest organiseren](https://pocketvonk.nl/feest-organiseren-checklist): gratis checklist met datums, om te printen.
+- [Lol met een lege telefoon](https://pocketvonk.nl/leeg): gratis spelletjes, tests en hulpmiddelen, zoals een [kroegquiz met 30 vragen](https://pocketvonk.nl/kroegquiz), [kroegbingo](https://pocketvonk.nl/kroegbingo), [rad voor het rondje](https://pocketvonk.nl/wie-haalt-het-rondje) en [drank berekenen voor een feest](https://pocketvonk.nl/hoeveel-drank-feest).
+- [Kennisbank](https://pocketvonk.nl/kennis): [wat kost een powerbankstation](https://pocketvonk.nl/wat-kost-een-powerbankstation), [opladers uitlenen of een station](https://pocketvonk.nl/opladers-uitlenen-of-powerbankstation), [telefoon opladen op een evenement](https://pocketvonk.nl/telefoon-opladen-op-evenement), [de beste plek voor een station](https://pocketvonk.nl/beste-plek-powerbankstation), [hoe werkt een powerbankstation](https://pocketvonk.nl/hoe-werkt-een-powerbankstation), [carnaval in je zaak](https://pocketvonk.nl/carnaval-telefoon-opladen-horeca).
+- [Merchandise](https://pocketvonk.myspreadshop.nl/): kleding en spullen met het PocketVonk-logo.
+- [Rekenmodel](https://pocketvonk.nl/rekenmodel): wat een gekocht station kan opleveren.
+- [Hulp bij huren](https://pocketvonk.nl/hulp): hulp voor gasten bij een probleem met een station.
+- [Voor de pers](https://pocketvonk.nl/pers): feiten, logo en contact voor journalisten.
+- [Gastvoorwaarden](https://pocketvonk.nl/voorwaarden)
+- [Privacyverklaring](https://pocketvonk.nl/privacy)
+
+## Contact
+
+- Telefoon: 06 25 26 92 22
+- E-mail: info@pocketvonk.nl
+- Adres: Calandweg 10a, 4612 PG Bergen op Zoom
+
+## Social media
+- Instagram: https://www.instagram.com/pocketvonk/
+- Facebook: https://www.facebook.com/profile.php?id=61597443287080
+- TikTok: https://www.tiktok.com/@pocketvonk
+- YouTube: https://www.youtube.com/@pocketvonk
