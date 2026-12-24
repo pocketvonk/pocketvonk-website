@@ -32,7 +32,7 @@ h2{font-size:clamp(34px,4.6vw,56px)}
 .top nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
 .top nav a{text-decoration:none;color:#c9d2c9}.top nav a:hover{color:#fff}
 .top .btn{min-height:40px;padding:0 18px;font-size:15px}
-@media(max-width:900px){.top .wrap{flex-wrap:wrap;row-gap:4px;padding-block:10px}.top .btn{margin-left:auto}.top nav{order:3;width:100%;margin:0;overflow-x:auto;gap:22px;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}.top nav a{white-space:nowrap;padding:8px 0}}
+@media(max-width:1120px){.top .wrap{flex-wrap:wrap;row-gap:4px;padding-block:10px}.top .btn{margin-left:auto}.top nav{order:3;width:100%;margin:0;overflow-x:auto;gap:22px;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}.top nav a{white-space:nowrap;padding:8px 0}}
 /* hero */
 .hero{padding-block:clamp(56px,8vw,104px) 0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -227,7 +227,7 @@ footer .legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--line-d
 @keyframes pvping{0%{box-shadow:0 0 0 0 rgba(141,255,28,.6)}100%{box-shadow:0 0 0 14px rgba(141,255,28,0)}}
 @media (prefers-reduced-motion:reduce){.hero-img,.hs-demo i{animation:none}.rv{opacity:1;transform:none}}
 /* telefoonmenu: alle menuknoppen zichtbaar bovenaan (21 dec) */
-@media(max-width:900px){
+@media(max-width:1120px){
 .top{position:relative}
 header.top .wrap{gap:10px;row-gap:10px;padding-block:12px}
 header.top .wrap>nav{order:5;flex:1 1 100%;width:100%;margin:0;overflow:visible;display:flex;flex-wrap:wrap;gap:8px;padding-top:2px}
@@ -283,5 +283,8 @@ details.meer ul,details.meer p{margin-top:12px}
 @media(max-width:1000px){.who4,.k3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.who4,.k3{grid-template-columns:minmax(0,1fr)}}
 .top nav a,.top .btn{white-space:nowrap}
-@media(min-width:901px) and (max-width:1240px){.top .wrap{gap:18px}.top nav{gap:16px;font-size:14px}}
+@media(min-width:1121px) and (max-width:1400px){.top .wrap{gap:18px}.top nav{gap:16px;font-size:14px}}
 @media(min-width:901px){.hero .facts{padding-bottom:28px}}
+@media(min-width:1121px) and (max-width:1240px){html[lang=fr] .top nav{gap:11px;font-size:13px}html[lang=fr] .top .wrap{gap:12px}}
+.as-table th,.as-table td{overflow-wrap:anywhere;hyphens:auto}
+.as-spec div>*{min-width:0;overflow-wrap:anywhere}.as-spec div{grid-template-columns:110px minmax(0,1fr)}@media(max-width:560px){.as-spec div{grid-template-columns:minmax(0,1fr)}}h1,h2{overflow-wrap:break-word;hyphens:manual}html[lang=de] h1{overflow-wrap:anywhere;hyphens:auto}
