@@ -138,7 +138,7 @@ footer a{color:var(--mut)}
   <input type="range" id="n" min="1" max="12" value="4" aria-label="Vermietungen pro Tag">
   <div class="row"><span><b id="nv">4</b> Vermietungen pro Tag</span><span class="mut small">26 Tage geöffnet</span></div>
   <div class="row"><span>Kostenlose Station<br><span class="mut small">Wir stellen auf, Sie bekommen einen Anteil</span></span><span class="num" id="gratis">€ 162</span></div>
-  <div class="row"><span>Selbst kaufen<br><span class="mut small">Alles gehört Ihnen, nach Zahlungs- und SIM-Kosten</span></span><span class="num" id="koop">€ 467</span></div>
+  <div class="row"><span>Selbst kaufen<br><span class="mut small">Alles gehört Ihnen, nach Zahlungs- und sonstigen Kosten</span></span><span class="num" id="koop">€ 470</span></div>
   <p class="small mut" style="margin-top:8px" id="terug">Eine gekaufte Station hat sich in etwa 2 Monaten amortisiert.</p>
   <p class="small mut">Pro Monat, zzgl. MwSt. Ein Gast mietet im Schnitt eine Stunde (6 €). Ein Rechenbeispiel, keine Garantie.</p>
 </div>
@@ -175,7 +175,7 @@ var n=document.getElementById("n");
 function eur(x){return "\u20ac "+Math.round(x).toLocaleString("de-DE")}
 function calc(){
   var d=+n.value,per=6/1.21,m=d*26,laag=Math.min(m,60),hoog=Math.max(0,m-60);
-  var gratis=laag*per*.25+hoog*per*.40,koop=m*per-m*0.34-13;
+  var gratis=laag*per*.25+hoog*per*.40,koop=m*per-m*0.34-10;
   document.getElementById("nv").textContent=d;
   document.getElementById("gratis").textContent=eur(gratis);
   document.getElementById("koop").textContent=eur(koop);

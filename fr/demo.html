@@ -138,7 +138,7 @@ footer a{color:var(--mut)}
   <input type="range" id="n" min="1" max="12" value="4" aria-label="Locations par jour">
   <div class="row"><span><b id="nv">4</b> locations par jour</span><span class="mut small">26 jours d’ouverture</span></div>
   <div class="row"><span>Borne gratuite<br><span class="mut small">Nous l’installons, vous recevez une part</span></span><span class="num" id="gratis">€ 162</span></div>
-  <div class="row"><span>Acheter vous-même<br><span class="mut small">Tout est à vous, après frais de paiement et de SIM</span></span><span class="num" id="koop">€ 467</span></div>
+  <div class="row"><span>Acheter vous-même<br><span class="mut small">Tout est à vous, après frais de paiement et autres frais</span></span><span class="num" id="koop">€ 470</span></div>
   <p class="small mut" style="margin-top:8px" id="terug">Une borne achetée est amortie en environ 2 mois.</p>
   <p class="small mut">Par mois, hors TVA. Un client loue en moyenne une heure (6 €). Un exemple de calcul, sans garantie.</p>
 </div>
@@ -175,7 +175,7 @@ var n=document.getElementById("n");
 function eur(x){return "\u20ac "+Math.round(x).toLocaleString("fr-FR")}
 function calc(){
   var d=+n.value,per=6/1.21,m=d*26,laag=Math.min(m,60),hoog=Math.max(0,m-60);
-  var gratis=laag*per*.25+hoog*per*.40,koop=m*per-m*0.34-13;
+  var gratis=laag*per*.25+hoog*per*.40,koop=m*per-m*0.34-10;
   document.getElementById("nv").textContent=d;
   document.getElementById("gratis").textContent=eur(gratis);
   document.getElementById("koop").textContent=eur(koop);

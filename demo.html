@@ -138,7 +138,7 @@ footer a{color:var(--mut)}
   <input type="range" id="n" min="1" max="12" value="4" aria-label="Verhuringen per dag">
   <div class="row"><span><b id="nv">4</b> verhuringen per dag</span><span class="mut small">26 dagen open</span></div>
   <div class="row"><span>Gratis station<br><span class="mut small">Wij plaatsen, jij krijgt een deel</span></span><span class="num" id="gratis">€ 162</span></div>
-  <div class="row"><span>Zelf kopen<br><span class="mut small">Alles is van jou, na betaal- en simkosten</span></span><span class="num" id="koop">€ 467</span></div>
+  <div class="row"><span>Zelf kopen<br><span class="mut small">Alles is van jou, na betaalkosten en overige kosten</span></span><span class="num" id="koop">€ 470</span></div>
   <p class="small mut" style="margin-top:8px" id="terug">Een gekocht station is in ongeveer 2 maanden terugverdiend.</p>
   <p class="small mut">Per maand, exclusief btw. Een gast huurt gemiddeld een uur (€ 6). Een rekenvoorbeeld, geen garantie.</p>
 </div>
@@ -175,7 +175,7 @@ var n=document.getElementById("n");
 function eur(x){return "\u20ac "+Math.round(x).toLocaleString("nl-NL")}
 function calc(){
   var d=+n.value,per=6/1.21,m=d*26,laag=Math.min(m,60),hoog=Math.max(0,m-60);
-  var gratis=laag*per*.25+hoog*per*.40,koop=m*per-m*0.34-13;
+  var gratis=laag*per*.25+hoog*per*.40,koop=m*per-m*0.34-10;
   document.getElementById("nv").textContent=d;
   document.getElementById("gratis").textContent=eur(gratis);
   document.getElementById("koop").textContent=eur(koop);

@@ -37,7 +37,7 @@
 - [Sport en vrije tijd](https://pocketvonk.nl/sport-en-recreatie): Sportclubs en kantines, sportscholen, zwembaden, pretparken, dierentuinen en musea.
 - [Wachten en winkelen](https://pocketvonk.nl/wachtruimtes-en-winkels): Winkelcentra, kappers, garages, wachtruimtes, bibliotheken en scholen.
 - [Dagverhuur](https://pocketvonk.nl/dagverhuur): een station huren voor een evenement, bruiloft of feest.
-- [Alle stations](https://pocketvonk.nl/assortiment): stations van 8 tot 96 powerbanks, op de toonbank, staand binnen en spatwaterdicht buiten, met levertijden.
+- [Alle stations](https://pocketvonk.nl/assortiment): stations van 8 tot 96 powerbanks, op de toonbank, staand binnen en voor buiten (IP54, beschermd tegen stof en opspattend water), met levertijden.
 - [Gratis of eigen station](https://pocketvonk.nl/gratis-of-eigen-station): gratis station met 25% van de opbrengst voor de zaak (40% boven 60 verhuringen per maand), of zelf kopen; vergelijking met rekenvoorbeeld.
 - [Verdien mee](https://pocketvonk.nl/verdien-mee): meeverdienen op twee manieren: als tipgever (een zaak tippen nadat je zelf met de eigenaar hebt gesproken, €25 tot €50 per station) of als partner (zelf verkopen, €150 tot €250 per verkocht station).
 - [Tipgever](https://pocketvonk.nl/tipgever): zo tip je een zaak, met bedragen en rekenhulp

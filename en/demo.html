@@ -138,7 +138,7 @@ footer a{color:var(--mut)}
   <input type="range" id="n" min="1" max="12" value="4" aria-label="Rentals per day">
   <div class="row"><span><b id="nv">4</b> rentals per day</span><span class="mut small">open 26 days</span></div>
   <div class="row"><span>Free station<br><span class="mut small">We place it, you get a share</span></span><span class="num" id="gratis">€ 162</span></div>
-  <div class="row"><span>Buy it yourself<br><span class="mut small">Everything is yours, after payment and SIM costs</span></span><span class="num" id="koop">€ 467</span></div>
+  <div class="row"><span>Buy it yourself<br><span class="mut small">Everything is yours, after payment and other costs</span></span><span class="num" id="koop">€ 470</span></div>
   <p class="small mut" style="margin-top:8px" id="terug">A purchased station pays for itself in about 2 months.</p>
   <p class="small mut">Per month, excluding VAT. A guest rents for one hour on average (€ 6). An example calculation, not a guarantee.</p>
 </div>
@@ -175,7 +175,7 @@ var n=document.getElementById("n");
 function eur(x){return "\u20ac "+Math.round(x).toLocaleString("en-GB")}
 function calc(){
   var d=+n.value,per=6/1.21,m=d*26,laag=Math.min(m,60),hoog=Math.max(0,m-60);
-  var gratis=laag*per*.25+hoog*per*.40,koop=m*per-m*0.34-13;
+  var gratis=laag*per*.25+hoog*per*.40,koop=m*per-m*0.34-10;
   document.getElementById("nv").textContent=d;
   document.getElementById("gratis").textContent=eur(gratis);
   document.getElementById("koop").textContent=eur(koop);
